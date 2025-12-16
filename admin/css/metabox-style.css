@@ -1,0 +1,49 @@
+.repeater-container { margin: 15px 0; border: 1px solid #ddd; padding: 15px; background: #f9f9f9; }
+.repeater-items { margin-bottom: 15px; }
+.repeater-item { margin: 10px 0; padding: 15px; background: white; border: 1px solid #ccc; position: relative; }
+.repeater-item-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #eee; }
+.repeater-item-title { font-weight: bold; color: #333; }
+.remove-repeater-item { color: #a00; text-decoration: none; }
+.remove-repeater-item:hover { color: #dc3232; }
+.repeater-field { margin: 10px 0; }
+.repeater-field label { display: block; font-weight: bold; margin-bottom: 5px; }
+.repeater-field input, .repeater-field textarea { width: 100%; }
+.repeater-controls { padding: 10px 0; border-top: 1px solid #ddd; }
+.repeater-limit-info { margin-left: 15px; color: #666; font-style: italic; }
+.add-repeater-item { margin-right: 10px; }
+        .homepage-metabox-wrapper { margin: 15px 0; }
+        .metabox-table { width: 100%; }
+        .metabox-table th { width: 200px; vertical-align: top; padding: 15px 10px; }
+        .metabox-table td { padding: 15px 10px; }
+        
+        /* Repeater Styles - Single Row Layout */
+        .repeater-container { margin: 15px 0; border: 1px solid #ddd; padding: 15px; background: #f9f9f9; }
+.repeater-items { margin-bottom: 15px; }
+.repeater-item { margin: 10px 0; padding: 15px; background: white; border: 1px solid #ccc; position: relative; }
+.repeater-item-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #eee; }
+.repeater-item-title { font-weight: bold; color: #333; }
+.remove-repeater-item { color: #a00; text-decoration: none; }
+.remove-repeater-item:hover { color: #dc3232; }
+.repeater-field { margin: 10px 0; }
+.repeater-field label { display: block; font-weight: bold; margin-bottom: 5px; }
+.repeater-field input, .repeater-field textarea { width: 100%; }
+.repeater-controls { padding: 10px 0; border-top: 1px solid #ddd; }
+.repeater-limit-info { margin-left: 15px; color: #666; font-style: italic; }
+.add-repeater-item { margin-right: 10px; }
+        
+        /* Image Upload Styles */
+        .image-upload-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .image-preview img {
+            max-width: 80px;
+            max-height: 80px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .image-upload-controls {
+            display: flex;
+            gap: 5px;
+        }
